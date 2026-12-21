@@ -1,0 +1,6 @@
+{
+  "name": "Chirakumar Redirect",
+  "description": "Automatic instant redirect to chirakumar-kez8wpw5.manus.space without permission prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
